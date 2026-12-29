@@ -20,6 +20,8 @@ Machine-readable, source-backed reference for Tmall Databank and related crowd p
 - `sources/brand-id-master.tsv`: original brand ID table supplied by the user.
 - `source-archives/`: original ZIP archive for exact provenance.
 - `scripts/build-index.ps1`: repeatable CSV-to-JSON normalization.
+- `scripts/validate-archive.mjs`: zero-dependency validator verifying JSON integrity, brand-ID string types & corrections, source JSON/labels linkage, CSV sync, and privacy boundaries.
+- `docs/archive-standard.md`: standardized directory layout, naming rules, 5-level evidence taxonomy, and deposit checklist.
 
 ## Parameter matching
 
